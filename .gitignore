@@ -1,0 +1,33 @@
+# Build
+**/target/
+**/build/
+*.jar
+*.war
+
+# IDE
+**/.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Obsidian (personal vault config)
+**/.obsidian/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Env / secrets
+.env
+*.env.local
+application-local.yaml
+application-local.properties
+
+# Claude
+.claude/
